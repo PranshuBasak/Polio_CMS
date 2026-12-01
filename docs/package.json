@@ -11,7 +11,7 @@
   "dependencies": {
     "@inkeep/cxkit-react": "^0.5.115",
     "@theguild/remark-mermaid": "^0.3.0",
-    "next": "16.0.8",
+    "next": "16.4.6",
     "nextra": "latest",
     "nextra-theme-docs": "latest",
     "react": "19.2.1",
@@ -19,9 +19,9 @@
   },
   "devDependencies": {
     "@inkeep/cxkit-types": "^0.5.115",
-    "@types/node": "^20",
-    "@types/react": "^19",
+    "@types/node": "^20.19.33",
+    "@types/react": "^19.2.14",
     "pagefind": "^1.4.0",
-    "typescript": "^5"
+    "typescript": "^5.9.3"
   }
 }
